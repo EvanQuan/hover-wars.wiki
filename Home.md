@@ -1,1 +1,1 @@
-Welcome to the CPSC585 wiki!
+Welcome to the Hover Wars wiki!
